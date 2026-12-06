@@ -14,7 +14,20 @@ A skill conduz um fluxo completo e verificável:
 4. prioriza alterações com maior impacto e menor risco;
 5. otimiza imagens, fontes, CSS, JavaScript, metadados e dados estruturados;
 6. valida build, testes, referências de assets, console e acessibilidade;
-7. entrega comparação antes/depois, ganhos mensuráveis e pendências externas.
+7. entrega comparação antes/depois, ganhos mensuráveis, pendências externas e o checklist de SEO local e AEO.
+
+## Checklist de entrega
+
+Todo projeto otimizado pela skill sai com estes itens conferidos:
+
+- ✅ sitemap.xml enviado no Search Console
+- ✅ robots.txt configurado
+- ✅ título e descrição meta em cada página
+- ✅ keywords reais da tua região
+- ✅ conteúdo estruturado pra AEO
+- ✅ llms.txt na raiz do site
+
+O envio do sitemap no Search Console depende do acesso do dono do site: a skill gera e valida o arquivo e entrega o passo a passo do envio.
 
 As metas de nota são tratadas com responsabilidade: **95+ em Performance e 100 em SEO são objetivos, não promessas automáticas**, porque hospedagem, rede, dispositivo e scripts de terceiros também influenciam o resultado.
 
@@ -24,6 +37,8 @@ As metas de nota são tratadas com responsabilidade: **95+ em Performance e 100 
 - Redução de CLS com dimensões e proporções explícitas.
 - Otimização de fontes, CSS, JavaScript e scripts de terceiros.
 - Metatags, canonical, robots, Open Graph, Twitter Cards, favicons e Schema.org.
+- SEO local com keywords reais da região, sitemap, robots.txt e envio no Search Console.
+- AEO (Answer Engine Optimization): conteúdo em pergunta e resposta, dados estruturados e `llms.txt` pra buscadores e assistentes de IA.
 - Estrutura semântica, navegação por teclado, contraste e textos alternativos.
 - Verificação de segurança, links externos, dependências, console e build de produção.
 - Relatório técnico com alterações, métricas, limitações e próximos passos.
@@ -49,10 +64,11 @@ As metas de nota são tratadas com responsabilidade: **95+ em Performance e 100 
 │   └── provas-sociais/
 └── references/
     ├── checklist.md
+    ├── seo-local-aeo.md
     └── resultados-observados.md
 ```
 
-O arquivo [`SKILL.md`](SKILL.md) contém o fluxo principal. O checklist técnico fica em [`references/checklist.md`](references/checklist.md), enquanto as evidências são descritas em [`references/resultados-observados.md`](references/resultados-observados.md).
+O arquivo [`SKILL.md`](SKILL.md) contém o fluxo principal. O checklist técnico fica em [`references/checklist.md`](references/checklist.md), o checklist de SEO local, AEO e llms.txt em [`references/seo-local-aeo.md`](references/seo-local-aeo.md), enquanto as evidências são descritas em [`references/resultados-observados.md`](references/resultados-observados.md).
 
 ## Como usar
 

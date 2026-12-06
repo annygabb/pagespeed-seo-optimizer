@@ -42,11 +42,19 @@ Use como roteiro adaptável, não como substituto da análise do projeto.
 - Description útil e específica, normalmente entre 120 e 160 caracteres.
 - Canonical absoluto e coerente com a URL pública.
 - Robots adequado ao ambiente; nunca indexar preview ou staging por acidente.
-- Sitemap e robots.txt coerentes quando aplicáveis.
+- Sitemap e robots.txt sempre presentes e coerentes; sitemap enviado no Search Console (ver [seo-local-aeo.md](seo-local-aeo.md)).
 - Open Graph e Twitter Card completos, com imagem absoluta e texto alternativo.
 - Favicons, apple-touch-icon e theme-color.
 - JSON-LD com tipo compatível com o negócio e apenas dados verdadeiros.
 - Conteúdo rastreável, links internos claros e ausência de duplicação evitável.
+
+## SEO local, AEO e llms.txt
+
+Seguir [seo-local-aeo.md](seo-local-aeo.md), que é obrigatório em toda entrega:
+
+- keywords reais da região aplicadas em cada página;
+- conteúdo em formato de pergunta e resposta direta, com JSON-LD correspondente;
+- `llms.txt` na raiz com resumo e links canônicos.
 
 ## Segurança e qualidade
 
@@ -63,3 +71,4 @@ Use como roteiro adaptável, não como substituto da análise do projeto.
 - Listar arquivos adicionados, modificados e removidos.
 - Comparar bytes antes/depois para assets otimizados.
 - Explicar itens não aplicados e fatores externos que limitam a nota.
+- Incluir o bloco "Checklist SEO local / AEO" com os 6 status.
